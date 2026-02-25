@@ -1,0 +1,24 @@
+# vsim -do ./config/run.tcl -lib work -c -wlf ./waveform.wlf work.top2 
+# Loading work.top2
+# Loading work.mem2
+# Loading work.mem
+# do ./config/run.tcl 
+# Vreme =    0, Adresa = 0000, Podatak = 0000000000000000, Upis = 0, Izlaz = 0000000000000000
+# Vreme =   15, Adresa = 0000, Podatak = 0011010100100100, Upis = 1, Izlaz = 0011010100100100
+# Vreme =   25, Adresa = 0001, Podatak = 0101111010000001, Upis = 1, Izlaz = 0101111010000001
+# Vreme =   35, Adresa = 0010, Podatak = 1101011000001001, Upis = 1, Izlaz = 1101011000001001
+# Vreme =   45, Adresa = 0011, Podatak = 0101011001100011, Upis = 1, Izlaz = 0101011001100011
+# Vreme =   55, Adresa = 0100, Podatak = 0111101100001101, Upis = 1, Izlaz = 0111101100001101
+# Vreme =   65, Adresa = 0101, Podatak = 1001100110001101, Upis = 1, Izlaz = 1001100110001101
+# Vreme =   75, Adresa = 0110, Podatak = 1000010001100101, Upis = 1, Izlaz = 1000010001100101
+# Vreme =   85, Adresa = 0111, Podatak = 0101001000010010, Upis = 1, Izlaz = 0101001000010010
+# Vreme =   95, Adresa = 1000, Podatak = 1110001100000001, Upis = 1, Izlaz = 1110001100000001
+# Vreme =  105, Adresa = 1001, Podatak = 1100110100001101, Upis = 1, Izlaz = 1100110100001101
+# Vreme =  115, Adresa = 1010, Podatak = 1111000101110110, Upis = 1, Izlaz = 1111000101110110
+# Vreme =  125, Adresa = 1011, Podatak = 1100110100111101, Upis = 1, Izlaz = 1100110100111101
+# Vreme =  135, Adresa = 1100, Podatak = 0101011111101101, Upis = 1, Izlaz = 0101011111101101
+# Vreme =  145, Adresa = 1101, Podatak = 1111011110001100, Upis = 1, Izlaz = 1111011110001100
+# Vreme =  155, Adresa = 1110, Podatak = 1110100111111001, Upis = 1, Izlaz = 1110100111111001
+# Vreme =  165, Adresa = 1111, Podatak = 0010010011000110, Upis = 1, Izlaz = 0010010011000110
+# ** Note: $finish    : ../src/simulation/top2.v(32)
+#    Time: 180 ps  Iteration: 0  Instance: /top2

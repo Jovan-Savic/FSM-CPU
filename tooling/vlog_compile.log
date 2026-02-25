@@ -1,0 +1,12 @@
+Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+C:\Program Files\altera\13.1\modelsim_ase\win32aloem\vlog.exe -work work -l ./vlog_compile.log -override_timescale 1 ps / 1 ps ../src/simulation/modules/alu.v ../src/simulation/modules/register.v ../src/simulation/top.v ../src/simulation/modules/mem.v ../src/simulation/modules/mem2.v ../src/simulation/top2.v 
+-- Compiling module alu
+-- Compiling module register
+-- Compiling module top
+-- Compiling module mem
+-- Compiling module mem2
+-- Compiling module top2
+
+Top level modules:
+	top
+	top2

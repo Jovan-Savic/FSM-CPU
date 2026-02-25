@@ -1,0 +1,7 @@
+src/simulation/modules/alu.v
+src/simulation/modules/register.v
+src/simulation/top.v
+src/simulation/modules/mem.v
+src/simulation/modules/mem2.v
+src/simulation/top2.v
+

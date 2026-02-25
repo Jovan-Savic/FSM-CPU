@@ -1,0 +1,40 @@
+-- Memory Initialization File for BEQ instruction test
+
+WIDTH=16;
+DEPTH=64;
+
+ADDRESS_RADIX=UNS;
+DATA_RADIX=HEX;
+
+CONTENT BEGIN
+	0:			0000;	-- R0 = 0
+	1:			0005;	-- R1 = 5
+	2:			0005;	-- R2 = 5
+	3:			0007;	-- R3 = 7
+	[4..7]:		0000;	-- R4-R7 = 0
+
+	-- Test 1: BEQ when operands ARE equal (R1==R2, both 5) => should jump to addr 12
+	8:			5120;	-- BEQ R1, R2, ...    (0101_0001_0010_0000)
+	9:			000C;	-- ... jump to addr 12
+
+	-- These should be SKIPPED if BEQ jumps correctly:
+	10:			8300;	-- OUT R3  (would output 7 — should NOT happen)
+	11:			F000;	-- STOP
+
+	-- Jump target for Test 1 (addr 12):
+	12:			8100;	-- OUT R1  => outputs 5 (proves jump worked)
+
+	-- Test 2: BEQ when operands are NOT equal (R1=5 != R3=7) => should NOT jump
+	13:			5130;	-- BEQ R1, R3, ...    (0101_0001_0011_0000)
+	14:			0011;	-- ... jump to addr 17
+
+	-- Should NOT be skipped (BEQ should fall through):
+	15:			8200;	-- OUT R2  => outputs 5 (proves no jump)
+	16:			F000;	-- STOP
+
+	-- Wrong jump target for Test 2 (should NOT reach here):
+	17:			8300;	-- OUT R3  (would output 7 — should NOT happen)
+	18:			F000;	-- STOP
+
+	[19..63]:	0000;
+END;

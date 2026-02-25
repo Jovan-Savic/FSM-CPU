@@ -1,0 +1,119 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\sj220206\Desktop\Projekat\tooling
+valu
+!i10b 1
+!s100 3k;UG4aT=I4l:>]mW278l1
+I^Wbz`Ud`nD68Pj9R9[1j]3
+VmF=PT^dDob99ME>0m0SOj3
+Z1 dC:\Users\sj220206\Desktop\Projekat\tooling
+Z2 w1769188019
+8../src/simulation/modules/alu.v
+F../src/simulation/modules/alu.v
+L0 1
+Z3 OV;L;10.1d;51
+r1
+!s85 0
+31
+Z4 !s108 1769188371.254000
+Z5 !s107 ../src/simulation/top2.v|../src/simulation/modules/mem2.v|../src/simulation/modules/mem.v|../src/simulation/top.v|../src/simulation/modules/register.v|../src/simulation/modules/alu.v|
+Z6 !s90 -work|work|-l|./vlog_compile.log|-override_timescale|1 ps / 1 ps|../src/simulation/modules/alu.v|../src/simulation/modules/register.v|../src/simulation/top.v|../src/simulation/modules/mem.v|../src/simulation/modules/mem2.v|../src/simulation/top2.v|
+!s101 -O0
+Z7 o-work work -override_timescale {1 ps / 1 ps} -O0
+vmem
+!i10b 1
+!s100 8ae?^la[mf4H@<ioSgR9^0
+IL]FGPmliElmh5OcC2NJ7I3
+V99Xa_aM?I899QaZT0fzzj2
+R1
+R2
+8../src/simulation/modules/mem.v
+F../src/simulation/modules/mem.v
+L0 1
+R3
+r1
+!s85 0
+31
+R4
+R5
+R6
+!s101 -O0
+R7
+vmem2
+!i10b 1
+!s100 h2hg]ePI>V7602YF@cIJ61
+I;eOiF9efX@O9d[35LB6C73
+VjakU2_ZCK:`h7EaDehS8^2
+R1
+R2
+8../src/simulation/modules/mem2.v
+F../src/simulation/modules/mem2.v
+L0 1
+R3
+r1
+!s85 0
+31
+R4
+R5
+R6
+!s101 -O0
+R7
+vregister
+!i10b 1
+!s100 ;W=3Z<SMWb2bIQjcLc4;62
+IQ5VF1[N?8?R5GIebhFZ^h1
+VA21>2?2>lXoI]KE<fh:Ll0
+R1
+R2
+8../src/simulation/modules/register.v
+F../src/simulation/modules/register.v
+L0 1
+R3
+r1
+!s85 0
+31
+R4
+R5
+R6
+!s101 -O0
+R7
+vtop
+!i10b 1
+!s100 0Zj_=ComMWQHmZz2OmTk53
+I<m[VeB[dTVT<4XDPe@KUI1
+Ve:gFW1CKLAXc^T:7k2HoD1
+R1
+R2
+8../src/simulation/top.v
+F../src/simulation/top.v
+L0 1
+R3
+r1
+!s85 0
+31
+R4
+R5
+R6
+!s101 -O0
+R7
+vtop2
+!i10b 1
+!s100 5W]l;:1X9^FEUXMHb4JL90
+I0SoFOQC`91=H8kL6^OfnK1
+VYGKNN:zAiIzAQWRWTGD:W3
+R1
+R2
+8../src/simulation/top2.v
+F../src/simulation/top2.v
+L0 1
+R3
+r1
+!s85 0
+31
+R4
+R5
+R6
+!s101 -O0
+R7
